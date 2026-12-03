@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "version": "0.3.0",
-  "tag": "v0.3.0",
-  "note": "Channels 0.3.0: update check and fast install",
-  "published_at": "2026-11-30T19:00:49Z"
+  "version": "0.4.0",
+  "tag": "v0.4.0",
+  "note": "Channels v0.4.0: managed tasks, session resume, handoff, review fixes",
+  "published_at": "2026-12-03T13:13:30Z"
 }
