@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.4.1",
-  "tag": "v0.4.1",
-  "note": "Release v0.4.1: no update prompt for dev builds; stale upgrade offer fixed",
-  "published_at": "2026-12-06T07:46:00Z",
+  "version": "0.5.0",
+  "tag": "v0.5.0",
+  "note": "In-app upgrade: upgrade Channels from the page or CLI",
+  "published_at": "2026-12-06T15:28:26Z",
   "wheel": {
-    "name": "channels-0.4.1-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.4.1/channels-0.4.1-py3-none-any.whl",
-    "sha256": "594818fd94255bc473b194fb64239ac5bd8a905cb7bf6ee169ff882378345cd7",
-    "size": 724922
+    "name": "channels-0.5.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.5.0/channels-0.5.0-py3-none-any.whl",
+    "sha256": "28cd4d86ce54d377fc636dd876069004fcdfb9e62528cd1301f5c0cee9ca1368",
+    "size": 730270
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.4.1/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.5.0/install.sh",
     "sha256": "04cb266016831eb5f624a64fcb364124004cfab38868b8c24dd1ccda5eec1ece"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.4.1"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.5.0"
 }
