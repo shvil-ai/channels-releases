@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.6.0",
-  "tag": "v0.6.0",
-  "note": "Channels v0.6.0: work-item history, search and retention",
-  "published_at": "2026-12-07T06:26:45Z",
+  "version": "0.7.0",
+  "tag": "v0.7.0",
+  "note": "Channels v0.7.0: work-item types, running plan step indicator",
+  "published_at": "2026-12-07T10:00:34Z",
   "wheel": {
-    "name": "channels-0.6.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.6.0/channels-0.6.0-py3-none-any.whl",
-    "sha256": "fb1e94608a6b7b980289d0e97cc09ea035559310d3a96af492e87e328139ed49",
-    "size": 742623
+    "name": "channels-0.7.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.7.0/channels-0.7.0-py3-none-any.whl",
+    "sha256": "a8c7845ca7e0db8a1085b8d8a54ff13d2f0342b6377f4fd90c7471901c231791",
+    "size": 761638
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.6.0/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.7.0/install.sh",
     "sha256": "04cb266016831eb5f624a64fcb364124004cfab38868b8c24dd1ccda5eec1ece"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.6.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.7.0"
 }
