@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.8.0",
-  "tag": "v0.8.0",
-  "note": "Channels v0.8.0: report a problem",
-  "published_at": "2026-12-07T18:10:45Z",
+  "version": "0.9.0",
+  "tag": "v0.9.0",
+  "note": "background-work-visibility: see background work and plan progress",
+  "published_at": "2026-12-08T14:25:28Z",
   "wheel": {
-    "name": "channels-0.8.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.8.0/channels-0.8.0-py3-none-any.whl",
-    "sha256": "76bdf8fd9d1e19a9ac2d610f44a766925980851c8a201d413adfa029975d0d27",
-    "size": 790539
+    "name": "channels-0.9.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.9.0/channels-0.9.0-py3-none-any.whl",
+    "sha256": "8f40f0736afc77734d84f152a17034fc0edd119fc4f7ea613b9785e22890021d",
+    "size": 795314
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.8.0/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.9.0/install.sh",
     "sha256": "04cb266016831eb5f624a64fcb364124004cfab38868b8c24dd1ccda5eec1ece"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.8.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.9.0"
 }
