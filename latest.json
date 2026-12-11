@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.9.1",
-  "tag": "v0.9.1",
-  "note": "Approved permission requests not re-asked; card levels and Settings > Permissions",
-  "published_at": "2026-12-10T13:35:28Z",
+  "version": "0.10.0",
+  "tag": "v0.10.0",
+  "note": "Channels 0.10.0: waiting-on-you detail, managed no-answer ask-again",
+  "published_at": "2026-12-11T06:57:35Z",
   "wheel": {
-    "name": "channels-0.9.1-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.9.1/channels-0.9.1-py3-none-any.whl",
-    "sha256": "5414f9ed55b1343a7eb64bf141d135bac46f280321280526f9ef80efa51b5307",
-    "size": 843974
+    "name": "channels-0.10.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.10.0/channels-0.10.0-py3-none-any.whl",
+    "sha256": "bb9e4bdd5feec97665f177fd2afd1f962733d77feee64f9906065c22e8034443",
+    "size": 851158
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.9.1/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.10.0/install.sh",
     "sha256": "04cb266016831eb5f624a64fcb364124004cfab38868b8c24dd1ccda5eec1ece"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.9.1"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.10.0"
 }
