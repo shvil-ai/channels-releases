@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.10.0",
-  "tag": "v0.10.0",
-  "note": "Channels 0.10.0: waiting-on-you detail, managed no-answer ask-again",
-  "published_at": "2026-12-11T06:57:35Z",
+  "version": "0.11.0",
+  "tag": "v0.11.0",
+  "note": "Channels 0.11.0: plan enforcement, ended-worker routing, load-flake fixes",
+  "published_at": "2026-12-13T13:10:59Z",
   "wheel": {
-    "name": "channels-0.10.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.10.0/channels-0.10.0-py3-none-any.whl",
-    "sha256": "bb9e4bdd5feec97665f177fd2afd1f962733d77feee64f9906065c22e8034443",
-    "size": 851158
+    "name": "channels-0.11.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.11.0/channels-0.11.0-py3-none-any.whl",
+    "sha256": "681b21f624124723a3ca695f917a285e50cc25159ccdf1fa03d1b365fbd22aab",
+    "size": 868544
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.10.0/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.11.0/install.sh",
     "sha256": "04cb266016831eb5f624a64fcb364124004cfab38868b8c24dd1ccda5eec1ece"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.10.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.11.0"
 }
