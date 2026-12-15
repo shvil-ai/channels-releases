@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.11.0",
-  "tag": "v0.11.0",
-  "note": "Channels 0.11.0: plan enforcement, ended-worker routing, load-flake fixes",
-  "published_at": "2026-12-13T13:10:59Z",
+  "version": "0.12.0",
+  "tag": "v0.12.0",
+  "note": "Channels v0.12.0: tmux-free P1a+P1b (pty backend, opt-in), idle-task fixes",
+  "published_at": "2026-12-15T09:30:39Z",
   "wheel": {
-    "name": "channels-0.11.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.11.0/channels-0.11.0-py3-none-any.whl",
-    "sha256": "681b21f624124723a3ca695f917a285e50cc25159ccdf1fa03d1b365fbd22aab",
-    "size": 868544
+    "name": "channels-0.12.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.12.0/channels-0.12.0-py3-none-any.whl",
+    "sha256": "1f2afe74127c247b74cfdc15bcbd1161568b9f3d1f1419d7f1a30362b076be14",
+    "size": 1044137
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.11.0/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.12.0/install.sh",
     "sha256": "04cb266016831eb5f624a64fcb364124004cfab38868b8c24dd1ccda5eec1ece"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.11.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.12.0"
 }
