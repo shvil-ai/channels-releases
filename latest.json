@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.13.0",
-  "tag": "v0.13.0",
-  "note": "v0.13.0: bash auto-approve, report diagnosis, outcome check, native install",
-  "published_at": "2026-12-16T18:03:13Z",
+  "version": "0.14.0",
+  "tag": "v0.14.0",
+  "note": "v0.14.0: desktop shell, tmux-free P2",
+  "published_at": "2026-12-17T06:28:54Z",
   "wheel": {
-    "name": "channels-0.13.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.13.0/channels-0.13.0-py3-none-any.whl",
-    "sha256": "df4ea7fd8205a5a88123e33d3230e250346d3c122209d8ab2a195eb881402a11",
+    "name": "channels-0.14.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.14.0/channels-0.14.0-py3-none-any.whl",
+    "sha256": "4a3e7c159680e1a2b64868fd585b665712c8210f42cccb43784e8068a4b4f79c",
     "size": 1198439
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.13.0/install.sh",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.14.0/install.sh",
     "sha256": "6fad187e68a465af8f986980c4678d68f878e1d8c94671251223d7ab47c7a7bb"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.13.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.14.0"
 }
