@@ -12,7 +12,7 @@
   },
   "install_sh": {
     "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.14.0/install.sh",
-    "sha256": "6fad187e68a465af8f986980c4678d68f878e1d8c94671251223d7ab47c7a7bb"
+    "sha256": "bbfb9ec40e111fc6a88ed95ce0b798540b1cd6a12ccbaeca51ae41b0154d5ce3"
   },
   "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.14.0"
 }
