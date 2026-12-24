@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.15.0",
-  "tag": "v0.15.0",
-  "note": "v0.15.0: Windows desktop shell, desktop fixes, held tasks, channels-bg",
-  "published_at": "2026-12-24T05:19:11Z",
+  "version": "0.16.0",
+  "tag": "v0.16.0",
+  "note": "Native Windows preview (ConPTY), pty last-output fix",
+  "published_at": "2026-12-24T09:42:44Z",
   "wheel": {
-    "name": "channels-0.15.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.15.0/channels-0.15.0-py3-none-any.whl",
-    "sha256": "516942de46aff4039029bb514c67fa7985936ec76daf58abbe97f6eb0126293e",
-    "size": 1278059
+    "name": "channels-0.16.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.16.0/channels-0.16.0-py3-none-any.whl",
+    "sha256": "0ec8fb8115b681b27c5af8bad0e636f1c2db23aa8ae8ba92bd56657b5b361ffc",
+    "size": 1298744
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.15.0/install.sh",
-    "sha256": "1280457e57ae97fef48fb06c68f0ce752a3241b970eb3d643d27c41ba91ff5e9"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.16.0/install.sh",
+    "sha256": "eb1af0e6e924d0b65d0e5b3e26c0474cd36654a62165a91295110340fd1d0962"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.15.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.16.0"
 }
