@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.17.0",
-  "tag": "v0.17.0",
-  "note": "PR report (off by default), Linux app menu, web-token and Tokens fixes",
-  "published_at": "2026-12-27T09:33:28Z",
+  "version": "0.18.0",
+  "tag": "v0.18.0",
+  "note": "Channels 0.18.0: desktop window crash reload, awaited answers delivered at once",
+  "published_at": "2026-12-27T16:42:29Z",
   "wheel": {
-    "name": "channels-0.17.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.17.0/channels-0.17.0-py3-none-any.whl",
-    "sha256": "4162e9b30b92ed5bddd50844dbefc4389468f6689fcf24bf960655af25bf3b79",
-    "size": 1450004
+    "name": "channels-0.18.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.18.0/channels-0.18.0-py3-none-any.whl",
+    "sha256": "165c7ce1b1fb508b74704b99fe4d987e6be998f8cab751e8da2af2327b9d3916",
+    "size": 1454441
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.17.0/install.sh",
-    "sha256": "84d0f31163edadd89ebcccb2eca31f8cdf005b2a4e2fb6f0e74c7a720eb0d814"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.18.0/install.sh",
+    "sha256": "735f05183696ab1a3cb3a4941e3075ba019245f9db566858a2c8203be0c32d75"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.17.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.18.0"
 }
