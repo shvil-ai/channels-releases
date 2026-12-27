@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.16.0",
-  "tag": "v0.16.0",
-  "note": "Native Windows preview (ConPTY), pty last-output fix",
-  "published_at": "2026-12-24T09:42:44Z",
+  "version": "0.17.0",
+  "tag": "v0.17.0",
+  "note": "PR report (off by default), Linux app menu, web-token and Tokens fixes",
+  "published_at": "2026-12-27T09:33:28Z",
   "wheel": {
-    "name": "channels-0.16.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.16.0/channels-0.16.0-py3-none-any.whl",
-    "sha256": "0ec8fb8115b681b27c5af8bad0e636f1c2db23aa8ae8ba92bd56657b5b361ffc",
-    "size": 1298744
+    "name": "channels-0.17.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.17.0/channels-0.17.0-py3-none-any.whl",
+    "sha256": "4162e9b30b92ed5bddd50844dbefc4389468f6689fcf24bf960655af25bf3b79",
+    "size": 1450004
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.16.0/install.sh",
-    "sha256": "eb1af0e6e924d0b65d0e5b3e26c0474cd36654a62165a91295110340fd1d0962"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.17.0/install.sh",
+    "sha256": "84d0f31163edadd89ebcccb2eca31f8cdf005b2a4e2fb6f0e74c7a720eb0d814"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.16.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.17.0"
 }
