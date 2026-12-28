@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.18.0",
-  "tag": "v0.18.0",
-  "note": "Channels 0.18.0: desktop window crash reload, awaited answers delivered at once",
-  "published_at": "2026-12-27T16:42:29Z",
+  "version": "0.19.0",
+  "tag": "v0.19.0",
+  "note": "Report-preview fix; agents no longer see Channels' Python packages",
+  "published_at": "2026-12-28T05:16:02Z",
   "wheel": {
-    "name": "channels-0.18.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.18.0/channels-0.18.0-py3-none-any.whl",
-    "sha256": "165c7ce1b1fb508b74704b99fe4d987e6be998f8cab751e8da2af2327b9d3916",
-    "size": 1454441
+    "name": "channels-0.19.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.19.0/channels-0.19.0-py3-none-any.whl",
+    "sha256": "2c56ad11deaa6096e407062b5c926fc94bc544d8a9f4924d81915203fcfa47b7",
+    "size": 1457297
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.18.0/install.sh",
-    "sha256": "735f05183696ab1a3cb3a4941e3075ba019245f9db566858a2c8203be0c32d75"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.19.0/install.sh",
+    "sha256": "6dfa49d1a37cade10e92cd64de8e8bf2dd2c2eadfb9950d0dbbf047476e7d567"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.18.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.19.0"
 }
