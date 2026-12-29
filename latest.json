@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.20.0",
-  "tag": "v0.20.0",
-  "note": "PR risk, design preview before the build, work-item description",
-  "published_at": "2026-12-28T13:52:44Z",
+  "version": "0.21.0",
+  "tag": "v0.21.0",
+  "note": "Customer impact, New feature, clock/PR-status/Windows date fixes",
+  "published_at": "2026-12-29T06:57:06Z",
   "wheel": {
-    "name": "channels-0.20.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.20.0/channels-0.20.0-py3-none-any.whl",
-    "sha256": "e256c1cd30a458ce5c0dc211b28f096b92df14855e1492b1096b7838914f379e",
-    "size": 1528749
+    "name": "channels-0.21.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.21.0/channels-0.21.0-py3-none-any.whl",
+    "sha256": "75cfee2846ae3839d74838c288ac1c3b5e2e5e10d761ee65759de524cccb72b2",
+    "size": 1582475
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.20.0/install.sh",
-    "sha256": "784336d3a533968896730c601925f9b0658d222c1e29bd225d7c0ef9a0b7f82b"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.21.0/install.sh",
+    "sha256": "4948ce2a3a64756c380aff69fc27297b718cec45303af2049bb16ccbd1c9bc3d"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.20.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.21.0"
 }
