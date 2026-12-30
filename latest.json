@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.22.0",
-  "tag": "v0.22.0",
-  "note": "PR report jump fix, report demo polish, design preview follow-ups",
-  "published_at": "2026-12-29T16:11:22Z",
+  "version": "0.23.0",
+  "tag": "v0.23.0",
+  "note": "Stuck task reviews fixed, readable Workflow tab, desktop window messages",
+  "published_at": "2026-12-30T12:33:18Z",
   "wheel": {
-    "name": "channels-0.22.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.22.0/channels-0.22.0-py3-none-any.whl",
-    "sha256": "a38aba192a2b5ceba51290b79ae2767abd7428c5bc97c0bc8c03732b624ce249",
-    "size": 1592136
+    "name": "channels-0.23.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.23.0/channels-0.23.0-py3-none-any.whl",
+    "sha256": "5be4f51a628075625907c16962dcb74a97ce851b118c5fa309a563da6bbe7f18",
+    "size": 1599917
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.22.0/install.sh",
-    "sha256": "cb9f2e3f0738e88ca53859dddf6e157c63a769a3eeb95b83b71392872ddcb52f"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.23.0/install.sh",
+    "sha256": "876aa407fcc98b1e79481e98bc70e55cc50fb0ab74b51d861125cac78dab00ed"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.22.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.23.0"
 }
