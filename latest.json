@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.26.0",
-  "tag": "v0.26.0",
-  "note": "Channels v0.26.0: model per task, bad steps wake their run, fewer To do cards",
-  "published_at": "2027-01-01T13:33:56Z",
+  "version": "0.27.0",
+  "tag": "v0.27.0",
+  "note": "Channels v0.27.0: see when a waiting task is expected to go on",
+  "published_at": "2027-01-01T14:56:42Z",
   "wheel": {
-    "name": "channels-0.26.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.26.0/channels-0.26.0-py3-none-any.whl",
-    "sha256": "50e8701ae0892c8c3d07543f22cf9e37b4c35ee33f02cb121568a69c465bc47a",
-    "size": 1651990
+    "name": "channels-0.27.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.27.0/channels-0.27.0-py3-none-any.whl",
+    "sha256": "e38764220d9da680d2565147c0a824b08fa588374c68560c7f4a06f8bf640754",
+    "size": 1653881
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.26.0/install.sh",
-    "sha256": "915148b028db37fdf402a0fe412ce826fa873351068569ccd2d86dffe79a0dd3"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.27.0/install.sh",
+    "sha256": "2c5e128adde7946592ad99657067a734f44a4d5b42c4b7a7085c46faf6bb9e62"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.26.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.27.0"
 }
