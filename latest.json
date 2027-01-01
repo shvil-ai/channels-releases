@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "version": "0.25.0",
-  "tag": "v0.25.0",
-  "note": "Bigger report pictures, report switches in Settings, default workflow",
-  "published_at": "2027-01-01T06:47:19Z",
+  "version": "0.26.0",
+  "tag": "v0.26.0",
+  "note": "Channels v0.26.0: model per task, bad steps wake their run, fewer To do cards",
+  "published_at": "2027-01-01T13:33:56Z",
   "wheel": {
-    "name": "channels-0.25.0-py3-none-any.whl",
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.25.0/channels-0.25.0-py3-none-any.whl",
-    "sha256": "c0a3cc57dada2fc9c87ac894db855d72d0eac7c85ba80b284efe1fb40b186ecf",
-    "size": 1643141
+    "name": "channels-0.26.0-py3-none-any.whl",
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.26.0/channels-0.26.0-py3-none-any.whl",
+    "sha256": "50e8701ae0892c8c3d07543f22cf9e37b4c35ee33f02cb121568a69c465bc47a",
+    "size": 1651990
   },
   "install_sh": {
-    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.25.0/install.sh",
-    "sha256": "137f789898df2da1ead1c74bdfe9eadfa5b869758239eedece7a0accb8986ce4"
+    "url": "https://github.com/shvil-ai/channels-releases/releases/download/v0.26.0/install.sh",
+    "sha256": "915148b028db37fdf402a0fe412ce826fa873351068569ccd2d86dffe79a0dd3"
   },
-  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.25.0"
+  "release_url": "https://github.com/shvil-ai/channels-releases/releases/tag/v0.26.0"
 }
